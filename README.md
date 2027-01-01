@@ -19,12 +19,12 @@ I'm Muhammad Talha, a backend engineer in Lahore, Pakistan. I build the parts of
 
 ## What I've shipped in production
 
-Software Engineer at **MindBlaze Technologies** since Sep 2024, including **Mallshark**, a multi-vendor marketplace with **1M+ users, 200+ vendors and 6K+ products** across Middle East warehouses:
+Software Engineer at **MindBlaze Technologies** since Sep 2024, including **Mallshark**, a multi-vendor marketplace with **1M+ registered users, 200+ vendors and 6K+ products** across Middle East warehouses:
 
 - **Faster product pages:** cut a product-detail API from **~6s to ~1.5s** by profiling queries, adding indexes, eager loading and trimming payloads.
-- **Search, rebuilt:** moved from Algolia to self-hosted Meilisearch, taking search responses from **~3–4s to ~2–2.5s** and saving **~$100/month**.
+- **Search, rebuilt:** moved from Algolia to self-hosted Meilisearch, improving search speed and result accuracy and saving **~$100/month**.
 - **Payments:** Stripe, PayPal and Crypto.com with signature-verified, idempotent webhook handling.
-- **Shipping:** FedEx, USPS and ShipStation for rates, labels and tracking.
+- **Shipping:** FedEx, DHL, USPS and ShipStation for rates, labels and tracking.
 - **API versioning:** v1–v3, so older mobile app releases keep working while new contracts evolve.
 - **Two databases, one workflow:** MySQL plus an external SQL Server for stock and customer-specific pricing.
 
