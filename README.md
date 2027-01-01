@@ -37,7 +37,7 @@ Client code is private — the [case studies](https://imiantalha.vercel.app/proj
 | [**Smart Timetable**](https://github.com/imiantalha/timetable) | University timetable planner: queued generation with schedule scoring, conflict detection for teacher, room and section clashes, and a Next.js drag-and-drop builder | Laravel 13 · Next.js 16 · TypeScript |
 | [**Attendance Management System**](https://github.com/imiantalha/attendance-management-system) | FormRequest → Service → API Resource layering, Sanctum API v1, RBAC with policies, PHPUnit tests and GitHub Actions CI | Laravel · MySQL |
 | [**Blossom Glimmer API**](https://github.com/imiantalha/blossom-glimmer-api) | AI chatbot built with the Laravel AI SDK, plus auth, roles and permissions, policies and queued workflows | Laravel 12 · MongoDB |
-| [**Weblogr**](https://github.com/imiantalha/weblogr) · [live demo](https://weblogr.up.railway.app/) | Auth written from scratch: Google OAuth 2.0 / OIDC with PKCE, CSRF protection, login throttling, secure sessions | PHP · MySQL |
+| [**Weblogr**](https://github.com/imiantalha/weblogr) | Auth written from scratch: Google OAuth 2.0 / OIDC with PKCE, CSRF protection, login throttling, secure sessions | PHP · MySQL |
 
 ## Toolbox
 
